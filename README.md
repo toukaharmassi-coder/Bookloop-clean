@@ -193,7 +193,7 @@ firebase deploy --only firestore --project YOUR-PROJECT-ID
 flutter test       # models, daily quote, Firebase error messages, email syntax
 ```
 
-## Brand
+## Brand 
 
 `assets/brand/` holds the logo (SVG + PNG, dark and light tiles): an open book
 inside a circular arrow, the loop a book travels when it is lent, read,
