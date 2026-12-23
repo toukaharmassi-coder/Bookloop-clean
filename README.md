@@ -14,7 +14,7 @@ Borrow and lend books with other students on your campus
   <img width="250" alt="BookLoop screenshot 3" src="https://github.com/user-attachments/assets/0551d07b-df11-4f6b-901c-c1808f8b14e6" />
 </p>
 
-## Main features
+## Main features 
 
 - **Account**: sign-up, login, password reset and email confirmation.
 - **Books**: search the books on campus, see their details, and add your own
